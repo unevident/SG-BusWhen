@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SG WhenBus</string>
+    <string name="refresh_location_button">Refresh Location</string>
+    <string name="refresh_timing_button">Refresh Timing</string>
+    <string name="stop_name_display">%1$s  -  %2$s</string>
+    <string name="service_timing_display">%1$s: %2$s min,        %3$s min,        %4$s min</string>
+</resources>
